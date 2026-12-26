@@ -53,7 +53,7 @@ OIDC_SUPERUSER_ROLE = ('client', 'gutenberg-superuser')
 # Uncomment these lines to enable OpenID Connect authentication.
 # AUTHENTICATION_BACKENDS = (
 #     'django.contrib.auth.backends.ModelBackend',
-#     'kdi_oidc_django.backends.OidcAuthBackend',
+#     'ksi_oidc_django.backends.OidcAuthBackend',
 # )
 
 # Celery

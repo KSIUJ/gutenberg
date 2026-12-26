@@ -33,7 +33,7 @@ To configure OpenID Connect within Gutenberg, you need to:
     This will let the users with the [Keycloak client role] `gutenberg-staff` access the admin panel
     and with the role `gutenberg-superuser` get all Django permissions.
 
-3. Add `kdi_oidc_django.backends.OidcAuthBackend` to `AUTHENTICATION_BACKENDS`.
+3. Add `ksi_oidc_django.backends.OidcAuthBackend` to `AUTHENTICATION_BACKENDS`.
     This will enable signing in with OpenID Connect and replace the default login view
     with a redirect to the OpenID Connect provider.
 
